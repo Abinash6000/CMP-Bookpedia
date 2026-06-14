@@ -10,11 +10,6 @@ The project demonstrates cross-platform development using Clean Architecture, MV
 <img width="300" alt="Screenshot_20260614-184606_CMP-Bookpedia" src="https://github.com/user-attachments/assets/73f79b8d-ec63-4b09-b8ae-9fc1c14cdee0" />
 <img width="300" alt="Screenshot_20260614-184559_CMP-Bookpedia" src="https://github.com/user-attachments/assets/60cfb17b-2532-48d4-acff-71d776f32f41" />
 
-
-## Demo
-
-Add a screen recording GIF or video here.
-
 ## Features
 
 * Search books using the Open Library API
