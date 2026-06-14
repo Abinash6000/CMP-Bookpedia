@@ -5,10 +5,11 @@ A Kotlin Multiplatform application built with Compose Multiplatform, targeting A
 The project demonstrates cross-platform development using Clean Architecture, MVVM, Ktor, Room, and Koin while sharing UI, business logic, and data layers across all platforms.
 
 ## Screenshots
+<img width="300" alt="Screenshot_20260614-184530_CMP-Bookpedia" src="https://github.com/user-attachments/assets/f0afd737-e51e-418c-aeb2-6d1e2b5297ab" />
+<img width="300" alt="Screenshot_20260614-184631_CMP-Bookpedia" src="https://github.com/user-attachments/assets/45100896-1d04-4fd1-902b-a5997a6728b3" />
+<img width="300" alt="Screenshot_20260614-184606_CMP-Bookpedia" src="https://github.com/user-attachments/assets/73f79b8d-ec63-4b09-b8ae-9fc1c14cdee0" />
+<img width="300" alt="Screenshot_20260614-184559_CMP-Bookpedia" src="https://github.com/user-attachments/assets/60cfb17b-2532-48d4-acff-71d776f32f41" />
 
-| Android        | iOS            | Desktop        |
-| -------------- | -------------- | -------------- |
-| Add Screenshot | Add Screenshot | Add Screenshot |
 
 ## Demo
 
